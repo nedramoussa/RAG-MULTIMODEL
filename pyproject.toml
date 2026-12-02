@@ -1,0 +1,27 @@
+[project]
+name = "rag-multimodel"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "nedra", email = "nedramoussa123@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "chromadb>=1.5.9",
+    "langchain>=1.5.2",
+    "langchain-core>=1.8.5",
+    "langchain-google-genai>=4.5.3",
+    "open-clip-torch>=4.2.2",
+    "pillow>=13.0.0",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.67.0",
+    "transformers>=5.24.1",
+]
+
+[project.scripts]
+rag-multimodel = "rag_multimodel:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
